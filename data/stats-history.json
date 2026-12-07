@@ -96,5 +96,12 @@
     "with_salary": 4326,
     "salary_pct": 19.6,
     "companies": 8557
+  },
+  {
+    "date": "2026-12-07",
+    "total": 20594,
+    "with_salary": 4498,
+    "salary_pct": 21.8,
+    "companies": 7909
   }
 ]
