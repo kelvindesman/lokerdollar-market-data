@@ -2,14 +2,14 @@
 
 ![Loker Dollar — open remote job market data](assets/social-preview.png)
 
-![active roles](https://img.shields.io/badge/active_roles-20%2C594-1f6feb)
-![salary disclosure](https://img.shields.io/badge/disclose_salary-21.8%25-orange)
-![updated](https://img.shields.io/badge/updated-2026--12--07-2ea043)
+![active roles](https://img.shields.io/badge/active_roles-4%2C460-1f6feb)
+![salary disclosure](https://img.shields.io/badge/disclose_salary-15.5%25-orange)
+![updated](https://img.shields.io/badge/updated-2026--12--14-2ea043)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22168464-1f6feb)](https://doi.org/10.5281/zenodo.22168464)
 ![license](https://img.shields.io/badge/license-CC--BY--4.0-blue)
 ![format](https://img.shields.io/badge/format-Frictionless_datapackage-8957e5)
 
-**20,594 active remote roles paying in USD, from 7,909 companies — and only 21.8% of them will tell you the salary.**
+**4,460 active remote roles paying in USD, from 1,398 companies — and only 15.5% of them will tell you the salary.**
 
 That number is the reason this repo exists. Job boards show you postings; almost
 none of them let you *measure* the market. This is the measurement layer: a
@@ -24,7 +24,7 @@ and says so.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kelvindesman/lokerdollar-market-data/blob/main/examples/quickstart.ipynb) — run the whole analysis in your browser, nothing to install.
 
-> **Last updated: 2026-12-07.** Regenerated weekly from the live [Loker Dollar](https://lokerdollar.com/en?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12) corpus. Free sample here; the full enriched dataset is paid.
+> **Last updated: 2026-12-14.** Regenerated weekly from the live [Loker Dollar](https://lokerdollar.com/en?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12) corpus. Free sample here; the full enriched dataset is paid.
 
 ---
 
@@ -59,11 +59,11 @@ Colab](https://colab.research.google.com/github/kelvindesman/lokerdollar-market-
 
 | title | company | remote_type | pay_min | pay_max | pay_currency | pay_period |
 | --- | --- | --- | --- | --- | --- | --- |
-| Senior Platform Engineer | Astra | remote-region | 190000 | 230000 | USD | yearly |
-| Documentation Engineer | Astronomer | remote-region | 150000 | 165000 | USD | yearly |
-| Cloud Alliances Director | Docker | remote-region | 188300 | 269000 | USD | yearly |
-| Senior Security Engineer, Detection and R… | Docker | remote-region | 118860 | 169800 | EUR | yearly |
-| Technical Consultant, NetSuite \| Strateg… | Ramp | remote-region | 219600 | 335500 | USD | yearly |
+| AI Research Fellowship 2027: CFI Invites … | Opportunities For Youth | worldwide | 50000 | 50000 | USD | yearly |
+| Senior Software Engineer | ZoomInfo | worldwide | 140000 | 180000 | USD | yearly |
+| Product Owner - Digital Purchase Apps | NielsenIQ | remote-region | 29200 | 42000 | EUR | yearly |
+| Product Owner - Consumer Data Enrichment | NielsenIQ | remote-region | 29200 | 42000 | EUR | yearly |
+| Senior Analyst, Strategic Finance | ZoomInfo | worldwide | 135000 | 176000 | USD | yearly |
 
 _50 rows in the current sample — every one active and salary-disclosing._
 
@@ -80,7 +80,7 @@ you build on it, rather than finding out in your own notebook.
 | `company` | string | 100% | Hiring company |
 | `location` | string | 100% | Stated location text |
 | `remote_type` | string | 100% | worldwide \| regional \| country-restricted \| hybrid |
-| `job_type` | string | 94% | full-time \| part-time \| contract \| internship |
+| `job_type` | string | 84% | full-time \| part-time \| contract \| internship |
 | `pay_min` | integer | 100% | Lower bound of the stated range |
 | `pay_max` | integer | 100% | Upper bound of the stated range |
 | `pay_currency` | string | 100% | ISO 4217 currency code |
@@ -101,17 +101,16 @@ Machine-readable schema: [`datapackage.json`](datapackage.json) (Frictionless Da
 
 ## Headline numbers
 
-- **20,594** active remote USD roles tracked right now
-- **4,498** (21.8%) disclose a salary range
-- **7,909** distinct hiring companies
+- **4,460** active remote USD roles tracked right now
+- **693** (15.5%) disclose a salary range
+- **1,398** distinct hiring companies
 
 ## Weekly trend
 
-Week over week: **-1,435** active roles, salary disclosure **+2.2 pp**.
+Week over week: **-16,134** active roles, salary disclosure **-6.3 pp**.
 
 | Week of | Active roles | With salary | Disclosure rate | Companies |
 | --- | ---: | ---: | ---: | ---: |
-| 2026-10-19 | 4,537 | 654 | 14.4% | 1,615 |
 | 2026-10-26 | 8,795 | 1,444 | 16.4% | 3,413 |
 | 2026-11-02 | 11,652 | 2,090 | 17.9% | 4,493 |
 | 2026-11-09 | 15,048 | 2,770 | 18.4% | 5,926 |
@@ -119,17 +118,20 @@ Week over week: **-1,435** active roles, salary disclosure **+2.2 pp**.
 | 2026-11-23 | 21,494 | 4,125 | 19.2% | 8,403 |
 | 2026-11-30 | 22,029 | 4,326 | 19.6% | 8,557 |
 | 2026-12-07 | 20,594 | 4,498 | 21.8% | 7,909 |
+| 2026-12-14 | 4,460 | 693 | 15.5% | 1,398 |
 
 Full machine-readable history: [`data/stats-history.json`](data/stats-history.json).
 
-## 🔓 Get the full dataset
+## 🔓 Get the market aggregates
 
-The sample is 50 rows. The complete, daily-refreshed dataset is
-**every active role**, with the live apply URL and a commercial redistribution
-license — for recruiters sourcing at volume, researchers who need the whole
-population, and anyone building on top of it.
+The sample is 50 rows. The paid file is different: numbers we
+compute from job ads pooled across many boards, never the ads themselves.
+One row per role family × province × month for six months, with ad counts,
+distinct employers, stated monthly pay quantiles (IDR), remote share and a
+month-over-month trend. Small cells are withheld. A commercial licence lets you
+resell or embed those aggregates.
 
-**→ [Download the full dataset](https://lokerdollar.com/en/data?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)**
+**→ [Get the market aggregates](https://lokerdollar.com/en/data?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)**
 
 ## Cite this dataset
 
@@ -137,7 +139,7 @@ Attribution is the licence condition — and the fastest way to help. Paste this
 wherever you publish a chart or a number from it:
 
 ```html
-Source: <a href="https://lokerdollar.com/en/data">Loker Dollar Remote Job Market Data</a> (CC BY 4.0), retrieved 2026-12-07.
+Source: <a href="https://lokerdollar.com/en/data">Loker Dollar Remote Job Market Data</a> (CC BY 4.0), retrieved 2026-12-14.
 ```
 
 ```bibtex
@@ -148,7 +150,7 @@ Source: <a href="https://lokerdollar.com/en/data">Loker Dollar Remote Job Market
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.22168464},
   url       = {https://lokerdollar.com/en/data},
-  note      = {Version 2026-12-07. CC BY 4.0}
+  note      = {Version 2026-12-14. CC BY 4.0}
 }
 ```
 
@@ -173,6 +175,8 @@ back to your work.
 - [Charts to cite and embed](https://lokerdollar.com/en/reports/charts?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
 - [Remote hiring data](https://lokerdollar.com/en/remote-hiring-data?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
 - [Skills remote employers ask for](https://lokerdollar.com/en/insights/skills?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
+- [Job Ad Red Flags Index: hidden pay, culture wording and age caps in job ads, global and Indonesia](https://lokerdollar.com/en/research/job-ad-red-flags?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
+- [The Great Sorting 2027: Indonesia's jobless rate fell, underemployment rose](https://lokerdollar.com/en/research/great-sorting-2027?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
 - [Indonesia IT Jobs vs Global Remote (2026)](https://lokerdollar.com/en/research/indonesia-it-jobs-vs-global-remote-2026?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
 - [AI-Skill Demand: Indonesia vs Global Remote (2026)](https://lokerdollar.com/en/research/ai-skill-demand-indonesia-vs-global-2026?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
 - [Remote ≠ Remote: The Skills That Open Global Work to Indonesians (2026)](https://lokerdollar.com/en/research/remote-geo-gap-indonesia-2026?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
