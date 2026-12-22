@@ -1,0 +1,4 @@
+as_of,measure,segment,unit,count,n,share_pct,ci95_low,ci95_high
+2026-08-19,states_no_eligibility_rule,all remote ads,ads,4904,6349,77.2,76.2,78.3
+2026-08-19,restricted_to_a_region,remote ads that state a rule,ads,864,1445,59.8,57.2,62.3
+2026-08-19,restricted_to_a_region,remote ads that state a rule excluding single-country feeds,ads,715,1036,69,66.1,71.8
