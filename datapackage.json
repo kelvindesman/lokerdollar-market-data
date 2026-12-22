@@ -1,18 +1,18 @@
 {
   "name": "lokerdollar-remote-job-market",
-  "title": "Loker Dollar — Remote Jobs Paying USD (weekly sample)",
-  "description": "Free weekly sample of active remote jobs paying in USD, parsed into structured columns: required skills, normalised salary, remote type, and geo-fit / Indonesia-fit signals. Per-column fill rates are published in the README. Full daily dataset: https://lokerdollar.com/en/data",
+  "title": "Loker Dollar Remote Job Market Data: aggregate tables",
+  "description": "Three small aggregate tables computed from job ads: how many remote ads state pay, how many say who may apply, and how often ads name generative AI in five Southeast Asian markets. Counts and shares with sample sizes and 95% intervals. No job-ad rows.",
   "homepage": "https://lokerdollar.com/en/data?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12",
-  "version": "2026.12.21",
-  "created": "2026-12-21T00:00:00Z",
+  "version": "2026.12.22",
+  "created": "2026-12-22T00:00:00Z",
   "keywords": [
     "jobs",
     "remote-work",
-    "salary-data",
+    "pay-transparency",
     "labor-market",
-    "open-data",
-    "indonesia",
-    "hiring"
+    "generative-ai",
+    "southeast-asia",
+    "open-data"
   ],
   "licenses": [
     {
@@ -30,113 +30,175 @@
   ],
   "resources": [
     {
-      "name": "sample-remote-jobs",
-      "path": "data/sample-remote-jobs.csv",
+      "name": "pay-disclosure",
+      "path": "data/pay-disclosure.csv",
+      "title": "Pay disclosure in remote job ads",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "description": "50 active, salary-disclosing remote roles, refreshed weekly. Drawn from a live corpus of 10,609 active roles.",
+      "description": "Share of active remote job ads, and of the employers behind them, that state pay, plus the currency of the pay they state. Pay we estimated is not counted. Currencies with fewer than 10 ads or 3 employers are withheld.",
       "schema": {
         "fields": [
           {
-            "name": "id",
-            "type": "string",
-            "description": "Stable internal job id"
+            "name": "as_of",
+            "type": "date",
+            "description": "Date the count was taken (ISO 8601)."
           },
           {
-            "name": "title",
+            "name": "measure",
             "type": "string",
-            "description": "Job title as posted"
+            "description": "What is being counted. The README lists the measures under each table."
           },
           {
-            "name": "company",
+            "name": "segment",
             "type": "string",
-            "description": "Hiring company"
+            "description": "The group the row covers: a market, a pay currency, or all remote ads."
           },
           {
-            "name": "location",
+            "name": "unit",
             "type": "string",
-            "description": "Stated location text"
+            "description": "What count and n are counting: ads or employers."
           },
           {
-            "name": "remote_type",
-            "type": "string",
-            "description": "worldwide | regional | country-restricted | hybrid"
-          },
-          {
-            "name": "job_type",
-            "type": "string",
-            "description": "full-time | part-time | contract | internship"
-          },
-          {
-            "name": "pay_min",
+            "name": "count",
             "type": "integer",
-            "description": "Lower bound of the stated range"
+            "description": "Number of units in the group that match the measure."
           },
           {
-            "name": "pay_max",
+            "name": "n",
             "type": "integer",
-            "description": "Upper bound of the stated range"
+            "description": "Sample size: number of units the share is taken over."
           },
           {
-            "name": "pay_currency",
-            "type": "string",
-            "description": "ISO 4217 currency code"
+            "name": "share_pct",
+            "type": "number",
+            "description": "count divided by n, in percent."
           },
           {
-            "name": "pay_period",
-            "type": "string",
-            "description": "yearly | monthly | hourly"
+            "name": "ci95_low",
+            "type": "number",
+            "description": "Lower end of the Wilson 95% interval, in percent."
           },
           {
-            "name": "skills_required",
-            "type": "string",
-            "description": "JSON array — must-have skills, extracted from the posting"
+            "name": "ci95_high",
+            "type": "number",
+            "description": "Upper end of the Wilson 95% interval, in percent."
+          }
+        ]
+      }
+    },
+    {
+      "name": "eligibility",
+      "path": "data/eligibility.csv",
+      "title": "Who may apply: eligibility rules in remote job ads",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Share of active remote job ads that say where applicants may live, and, among those that do, the share that shut out people outside a named region. One snapshot, 19 August 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "as_of",
+            "type": "date",
+            "description": "Date the count was taken (ISO 8601)."
           },
           {
-            "name": "skills_bonus",
+            "name": "measure",
             "type": "string",
-            "description": "JSON array — nice-to-have skills. Not yet populated; see the Filled column."
+            "description": "What is being counted. The README lists the measures under each table."
           },
           {
-            "name": "green_flags",
+            "name": "segment",
             "type": "string",
-            "description": "JSON array — positive signals (async, equity, visa support). Not yet populated; see the Filled column."
+            "description": "The group the row covers: a market, a pay currency, or all remote ads."
           },
           {
-            "name": "red_flags",
+            "name": "unit",
             "type": "string",
-            "description": "JSON array — caution signals (unpaid trial, vague scope). Sparse; see the Filled column."
+            "description": "What count and n are counting: ads or employers."
           },
           {
-            "name": "indonesian_context",
-            "type": "string",
-            "description": "JSON — Indonesia-fit notes (timezone overlap, hiring posture)"
+            "name": "count",
+            "type": "integer",
+            "description": "Number of units in the group that match the measure."
           },
           {
-            "name": "posted_at",
-            "type": "string",
-            "description": "ISO 8601 posting timestamp"
+            "name": "n",
+            "type": "integer",
+            "description": "Sample size: number of units the share is taken over."
           },
           {
-            "name": "company_size_min_stated",
-            "type": "string",
-            "description": ""
+            "name": "share_pct",
+            "type": "number",
+            "description": "count divided by n, in percent."
           },
           {
-            "name": "company_size_max_stated",
-            "type": "string",
-            "description": ""
+            "name": "ci95_low",
+            "type": "number",
+            "description": "Lower end of the Wilson 95% interval, in percent."
           },
           {
-            "name": "company_size_seen_at",
-            "type": "string",
-            "description": ""
+            "name": "ci95_high",
+            "type": "number",
+            "description": "Upper end of the Wilson 95% interval, in percent."
+          }
+        ]
+      }
+    },
+    {
+      "name": "generative-ai-mentions",
+      "path": "data/generative-ai-mentions.csv",
+      "title": "Generative-AI mentions in job ads, by market",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Share of archived job ads from 2023 to 2026 that name generative AI or a generative-AI tool, in five Southeast Asian markets. Same word list in every market.",
+      "schema": {
+        "fields": [
+          {
+            "name": "as_of",
+            "type": "date",
+            "description": "Date the count was taken (ISO 8601)."
           },
           {
-            "name": "company_hiring_activity_trend",
+            "name": "measure",
             "type": "string",
-            "description": ""
+            "description": "What is being counted. The README lists the measures under each table."
+          },
+          {
+            "name": "segment",
+            "type": "string",
+            "description": "The group the row covers: a market, a pay currency, or all remote ads."
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "What count and n are counting: ads or employers."
+          },
+          {
+            "name": "count",
+            "type": "integer",
+            "description": "Number of units in the group that match the measure."
+          },
+          {
+            "name": "n",
+            "type": "integer",
+            "description": "Sample size: number of units the share is taken over."
+          },
+          {
+            "name": "share_pct",
+            "type": "number",
+            "description": "count divided by n, in percent."
+          },
+          {
+            "name": "ci95_low",
+            "type": "number",
+            "description": "Lower end of the Wilson 95% interval, in percent."
+          },
+          {
+            "name": "ci95_high",
+            "type": "number",
+            "description": "Upper end of the Wilson 95% interval, in percent."
           }
         ]
       }
