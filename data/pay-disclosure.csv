@@ -1,0 +1,9 @@
+as_of,measure,segment,unit,count,n,share_pct,ci95_low,ci95_high
+2026-12-22,ad_states_pay,all remote ads,ads,3063,10445,29.3,28.5,30.2
+2026-12-22,employer_states_pay_in_any_ad,all remote ads,employers,638,2383,26.8,25,28.6
+2026-12-22,currency_of_stated_pay,USD,ads,2717,3063,88.7,87.5,89.8
+2026-12-22,currency_of_stated_pay,CAD,ads,137,3063,4.5,3.8,5.3
+2026-12-22,currency_of_stated_pay,EUR,ads,101,3063,3.3,2.7,4
+2026-12-22,currency_of_stated_pay,GBP,ads,37,3063,1.2,0.9,1.7
+2026-12-22,currency_of_stated_pay,SGD,ads,22,3063,0.7,0.5,1.1
+2026-12-22,currency_of_stated_pay,IDR,ads,21,3063,0.7,0.4,1
