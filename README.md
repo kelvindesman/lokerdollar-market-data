@@ -1,169 +1,167 @@
-# Remote Jobs That Pay in USD — a free, weekly, open dataset
+# Remote job ads: pay, eligibility and AI mentions
 
-![Loker Dollar — open remote job market data](assets/social-preview.png)
-
-![active roles](https://img.shields.io/badge/active_roles-10%2C609-1f6feb)
-![salary disclosure](https://img.shields.io/badge/disclose_salary-28.8%25-orange)
-![updated](https://img.shields.io/badge/updated-2026--12--21-2ea043)
+![updated](https://img.shields.io/badge/updated-2026--12--22-2ea043)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22168464-1f6feb)](https://doi.org/10.5281/zenodo.22168464)
 ![license](https://img.shields.io/badge/license-CC--BY--4.0-blue)
 ![format](https://img.shields.io/badge/format-Frictionless_datapackage-8957e5)
 
-**10,609 active remote roles paying in USD, from 2,411 companies — and only 28.8% of them will tell you the salary.**
+**29.3% of the 10,445 active remote job ads we hold state pay. In August 2026, 77.2% did not say who may apply.**
 
-That number is the reason this repo exists. Job boards show you postings; almost
-none of them let you *measure* the market. This is the measurement layer: a
-weekly, openly-licensed slice of a live corpus, with each posting parsed into
-structured columns — required skills, a normalised pay range, remote and
-timezone fit — rather than left as prose.
+This repo holds three small tables computed by [Loker Dollar](https://lokerdollar.com/en?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12) from job ads. Every row has a count, a sample size,
+a date and a 95% range. There are no job ads in here, only counts and shares.
 
-Every column ships with its fill rate, below. Some of the schema is aspirational
-and says so.
+**Last updated: 2026-12-22.** The pay table is recomputed every week. The other two are dated snapshots.
 
-**[⬇️ Grab the sample CSV](data/sample-remote-jobs.csv)** · **[📈 Get the full daily dataset](https://lokerdollar.com/en/data?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)** · **[📊 Read the free market reports](https://lokerdollar.com/en/reports/roles?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)**
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kelvindesman/lokerdollar-market-data/blob/main/examples/quickstart.ipynb)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kelvindesman/lokerdollar-market-data/blob/main/examples/quickstart.ipynb) — run the whole analysis in your browser, nothing to install.
+## What the tables show
 
-> **Last updated: 2026-12-21.** Regenerated weekly from the live [Loker Dollar](https://lokerdollar.com/en?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12) corpus. Free sample here; the full enriched dataset is paid.
+### 1. Pay: 29.3% of remote ads state it
 
----
+As of 2026-12-22, 3,063 of 10,445 active remote ads state pay
+(95% range 28.5–30.2%). Counted by employer, 638 of 2,383
+(26.8%) state it in at least one ad. Pay we estimated ourselves is not counted.
 
-## Try it in 30 seconds
+Among the ads that state pay, by currency:
+
+| Currency | Ads | Out of | Share | 95% range |
+| --- | ---: | ---: | ---: | ---: |
+| USD | 2,717 | 3,063 | 88.7% | 87.5–89.8% |
+| CAD | 137 | 3,063 | 4.5% | 3.8–5.3% |
+| EUR | 101 | 3,063 | 3.3% | 2.7–4% |
+| GBP | 37 | 3,063 | 1.2% | 0.9–1.7% |
+| SGD | 22 | 3,063 | 0.7% | 0.5–1.1% |
+| IDR | 21 | 3,063 | 0.7% | 0.4–1% |
+
+Currencies with fewer than 10 ads or 3 employers are left out, so the rows need not add up to 100%.
+The share depends on which career pages we collect, so read it as a description of these ads, not of all hiring.
+
+File: `pay-disclosure.csv`. Measures: `ad_states_pay`, `employer_states_pay_in_any_ad`, `currency_of_stated_pay`.
+
+### 2. Who may apply: 77.2% of remote ads do not say
+
+On 2026-08-19, 4,904 of 6,349 active remote ads stated no rule about where
+applicants may live. Of those that did, between 59.8% and 69% shut out people outside a named region: 59.8% (864 of 1,445)
+going by the ad text alone, and 69% (715 of 1,036) once feeds that only list one country are left out. If every ad
+in a one-country feed is counted as restricted, the upper bound is 78.8%.
+
+This is one snapshot and has not been refreshed. A program read the ads: when we checked it by hand,
+40 of the 44 ads it marked as restricted were. Some of those ads were also used to build the program. "No rule" means it found none. It does not mean the job is open to everyone.
+[Method and limits](https://lokerdollar.com/en/research/ai-hiring-stack-2026?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12).
+
+File: `eligibility.csv`. Measures: `states_no_eligibility_rule`, `restricted_to_a_region`.
+
+### 3. Generative AI in job ads, five Southeast Asian markets
+
+| Market | Ads | Out of | Share | 95% range |
+| --- | ---: | ---: | ---: | ---: |
+| Malaysia | 138 | 6,023 | 2.29% | 1.94–2.7% |
+| Thailand | 67 | 8,522 | 0.79% | 0.62–1% |
+| Singapore | 14 | 1,793 | 0.78% | 0.47–1.31% |
+| Philippines | 25 | 3,357 | 0.74% | 0.5–1.1% |
+| Indonesia | 51 | 23,706 | 0.22% | 0.16–0.28% |
+
+Archived ads from 2023 to 2026, all kinds of jobs, read with one word list (ChatGPT, generative AI, LLM,
+Copilot, Midjourney and similar). A mention is not a requirement. The job boards differ from market to market, so small gaps between countries may
+come from the boards. [Method and limits](https://lokerdollar.com/en/research/pandoras-box-ep1-ai-job-ads-2026?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12).
+
+File: `generative-ai-mentions.csv`. Measures: `names_generative_ai`.
+
+## Use it
 
 ```bash
-curl -sL https://raw.githubusercontent.com/kelvindesman/lokerdollar-market-data/main/data/sample-remote-jobs.csv | head -3
+curl -sL https://raw.githubusercontent.com/kelvindesman/lokerdollar-market-data/main/data/pay-disclosure.csv
 ```
 
 ```python
 import pandas as pd
 
-df = pd.read_csv("https://raw.githubusercontent.com/kelvindesman/lokerdollar-market-data/main/data/sample-remote-jobs.csv")
-# Which remote roles pay the most, and who is hiring for them?
-print(df.sort_values("pay_max", ascending=False)[["title", "company", "pay_min", "pay_max"]].head(10))
+ai = pd.read_csv("https://raw.githubusercontent.com/kelvindesman/lokerdollar-market-data/main/data/generative-ai-mentions.csv")
+print(ai[["segment", "count", "n", "share_pct", "ci95_low", "ci95_high"]])
 ```
 
 ```sql
--- DuckDB: no download needed
-SELECT title, company, pay_min, pay_max, pay_currency
-FROM 'https://raw.githubusercontent.com/kelvindesman/lokerdollar-market-data/main/data/sample-remote-jobs.csv'
-WHERE pay_period = 'yearly'
-ORDER BY pay_max DESC
-LIMIT 10;
+-- DuckDB
+SELECT segment, count, n, share_pct
+FROM 'https://raw.githubusercontent.com/kelvindesman/lokerdollar-market-data/main/data/pay-disclosure.csv'
+WHERE measure = 'currency_of_stated_pay'
+ORDER BY count DESC;
 ```
 
-Want it worked through end to end — top payers, pay distribution, the skills
-that travel with the top of the range? **[Open the notebook in
-Colab](https://colab.research.google.com/github/kelvindesman/lokerdollar-market-data/blob/main/examples/quickstart.ipynb)** ([source](examples/quickstart.ipynb)).
+[Open the notebook in Colab](https://colab.research.google.com/github/kelvindesman/lokerdollar-market-data/blob/main/examples/quickstart.ipynb) to draw all three tables ([source](examples/quickstart.ipynb)).
 
-## Preview
+## Columns
 
-| title | company | remote_type | pay_min | pay_max | pay_currency | pay_period |
-| --- | --- | --- | --- | --- | --- | --- |
-| Senior Product Analyst, Growth | Evolve | remote-region | 120000 | 140000 | USD | yearly |
-| DIFM Sales Leader- US & Canada | Castrol | remote-region | 187000 | 267000 | USD | yearly |
-| Clinical Reimbursement Assistant (Contrac… | Natera | remote-region | 17 | 25 | USD | hourly |
-| Business Operations Lead | Oura | remote-region | 142000 | 210000 | USD | yearly |
-| Curriculum Developer | Tailscale | remote-region | 235840 | 265320 | CAD | yearly |
+All three CSV files in `data/` share these columns. Schema: [`datapackage.json`](datapackage.json) (Frictionless Data Package).
 
-_50 rows in the current sample — every one active and salary-disclosing._
+| Column | Type | Meaning |
+| --- | --- | --- |
+| `as_of` | date | Date the count was taken (ISO 8601). |
+| `measure` | string | What is being counted. The README lists the measures under each table. |
+| `segment` | string | The group the row covers: a market, a pay currency, or all remote ads. |
+| `unit` | string | What count and n are counting: ads or employers. |
+| `count` | integer | Number of units in the group that match the measure. |
+| `n` | integer | Sample size: number of units the share is taken over. |
+| `share_pct` | number | count divided by n, in percent. |
+| `ci95_low` | number | Lower end of the Wilson 95% interval, in percent. |
+| `ci95_high` | number | Upper end of the Wilson 95% interval, in percent. |
 
-## Data dictionary
+## Weekly counts
 
-`Filled` is the share of rows in **this** sample that actually carry a value —
-published so you can see what the enrichment does and does not deliver before
-you build on it, rather than finding out in your own notebook.
+These rows show how many ads we hold, not how big the job market is. When we add or lose a source, they move.
 
-| Column | Type | Filled | Meaning |
-| --- | --- | ---: | --- |
-| `id` | string | 100% | Stable internal job id |
-| `title` | string | 100% | Job title as posted |
-| `company` | string | 100% | Hiring company |
-| `location` | string | 100% | Stated location text |
-| `remote_type` | string | 100% | worldwide \| regional \| country-restricted \| hybrid |
-| `job_type` | string | 36% | full-time \| part-time \| contract \| internship |
-| `pay_min` | integer | 100% | Lower bound of the stated range |
-| `pay_max` | integer | 100% | Upper bound of the stated range |
-| `pay_currency` | string | 100% | ISO 4217 currency code |
-| `pay_period` | string | 100% | yearly \| monthly \| hourly |
-| `skills_required` | string | 98% | JSON array — must-have skills, extracted from the posting |
-| `skills_bonus` | string | 0% | JSON array — nice-to-have skills. Not yet populated; see the Filled column. |
-| `green_flags` | string | 0% | JSON array — positive signals (async, equity, visa support). Not yet populated; see the Filled column. |
-| `red_flags` | string | 0% | JSON array — caution signals (unpaid trial, vague scope). Sparse; see the Filled column. |
-| `indonesian_context` | string | 100% | JSON — Indonesia-fit notes (timezone overlap, hiring posture) |
-| `posted_at` | string | 100% | ISO 8601 posting timestamp |
-| `company_size_min_stated` | string | — |  |
-| `company_size_max_stated` | string | — |  |
-| `company_size_seen_at` | string | — |  |
-| `company_hiring_activity_trend` | string | — |  |
+Since the week before: **-164** active remote ads, and the share that state pay moved **+0.5 points**.
 
-The sample omits `source_url` (the live apply link); the paid tiers include it.
-Machine-readable schema: [`datapackage.json`](datapackage.json) (Frictionless Data Package).
+| Week of | What is counted | Active ads | State pay | Share | Employers |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 2026-11-09 | all ads, on-site included | 15,048 | 2,770 | 18.4% | 5,926 |
+| 2026-11-16 | all ads, on-site included | 18,545 | 3,559 | 19.2% | 7,296 |
+| 2026-11-23 | all ads, on-site included | 21,494 | 4,125 | 19.2% | 8,403 |
+| 2026-11-30 | all ads, on-site included | 22,029 | 4,326 | 19.6% | 8,557 |
+| 2026-12-07 | all ads, on-site included | 20,594 | 4,498 | 21.8% | 7,909 |
+| 2026-12-14 | remote ads only | 4,460 | 693 | 15.5% | 1,398 |
+| 2026-12-21 | remote ads only | 10,609 | 3,052 | 28.8% | 2,411 |
+| 2026-12-22 | remote ads only | 10,445 | 3,063 | 29.3% | 2,383 |
 
-## Headline numbers
+- **14 December 2026: the count changed.** Earlier rows count every active ad in our collection, on-site jobs included. When we checked on 14 December, 16,445 of 20,982 active ads (78%) were on-site. From that date the rows count remote ads only. The two parts cannot be compared.
+- **21 December 2026: we collected from more places.** During the week before, we added many employer career pages. Of the 10,415 remote ads active on 22 December, 6,276 were first collected after 14 December. The rise from 4,460 to 10,609 mostly shows wider collection. It does not show that hiring doubled.
 
-- **10,609** active remote USD roles tracked right now
-- **3,052** (28.8%) disclose a salary range
-- **2,411** distinct hiring companies
+Every week so far: [`data/stats-history.json`](data/stats-history.json). Its `counts` field says what each row counts.
 
-## Weekly trend
+## Need a finer cut?
 
-Week over week: **+6,149** active roles, salary disclosure **+13.3 pp**.
+The paid file covers Indonesia: one row per role family, province and month for six months, with ad counts,
+employer counts, stated monthly pay quantiles in rupiah, remote share and the month-over-month trend. It is also aggregates only,
+and cells under 10 ads or 3 employers are withheld. A commercial licence lets you resell or embed the numbers.
 
-| Week of | Active roles | With salary | Disclosure rate | Companies |
-| --- | ---: | ---: | ---: | ---: |
-| 2026-11-02 | 11,652 | 2,090 | 17.9% | 4,493 |
-| 2026-11-09 | 15,048 | 2,770 | 18.4% | 5,926 |
-| 2026-11-16 | 18,545 | 3,559 | 19.2% | 7,296 |
-| 2026-11-23 | 21,494 | 4,125 | 19.2% | 8,403 |
-| 2026-11-30 | 22,029 | 4,326 | 19.6% | 8,557 |
-| 2026-12-07 | 20,594 | 4,498 | 21.8% | 7,909 |
-| 2026-12-14 | 4,460 | 693 | 15.5% | 1,398 |
-| 2026-12-21 | 10,609 | 3,052 | 28.8% | 2,411 |
-
-Full machine-readable history: [`data/stats-history.json`](data/stats-history.json).
-
-## 🔓 Get the market aggregates
-
-The sample is 50 rows. The paid file is different: numbers we
-compute from job ads pooled across many boards, never the ads themselves.
-One row per role family × province × month for six months, with ad counts,
-distinct employers, stated monthly pay quantiles (IDR), remote share and a
-month-over-month trend. Small cells are withheld. A commercial licence lets you
-resell or embed those aggregates.
-
-**→ [Get the market aggregates](https://lokerdollar.com/en/data?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)**
+**[See the paid market aggregates](https://lokerdollar.com/en/data?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)**
 
 ## Cite this dataset
 
-Attribution is the licence condition — and the fastest way to help. Paste this
-wherever you publish a chart or a number from it:
+Attribution is the licence condition. Paste this wherever you publish a chart or a number from it:
 
 ```html
-Source: <a href="https://lokerdollar.com/en/data">Loker Dollar Remote Job Market Data</a> (CC BY 4.0), retrieved 2026-12-21.
+Source: <a href="https://lokerdollar.com/en/data">Loker Dollar Remote Job Market Data</a> (CC BY 4.0), retrieved 2026-12-22.
 ```
 
 ```bibtex
 @dataset{lokerdollar_remote_job_market,
-  title     = {Loker Dollar Remote Job Market Data --- USD roles, weekly sample},
+  title     = {Loker Dollar Remote Job Market Data},
   author    = {{Loker Dollar}},
   year      = {2026},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.22168464},
   url       = {https://lokerdollar.com/en/data},
-  note      = {Version 2026-12-21. CC BY 4.0}
+  note      = {Version 2026-12-22. CC BY 4.0}
 }
 ```
 
-The DOI above is the *concept* DOI: it always resolves to the newest archived
-version. Archived snapshots: <https://doi.org/10.5281/zenodo.22168464>.
+The DOI always resolves to the newest archived version: <https://doi.org/10.5281/zenodo.22168464>. An archived version can be older than this
+page, so quote the version you used. GitHub's **Cite this repository** button reads [`CITATION.cff`](CITATION.cff).
 
-GitHub's **Cite this repository** button reads [`CITATION.cff`](CITATION.cff).
+Built something with this? [Open a showcase issue](https://github.com/kelvindesman/lokerdollar-market-data/issues/new?template=showcase.yml).
 
-Publishing something built on this? [Open a showcase issue](https://github.com/kelvindesman/lokerdollar-market-data/issues/new?template=showcase.yml)
-— good analyses get linked from the reports below, which is a real inbound link
-back to your work.
-
-## Free reports built on this data
+## Free reports
 
 - [Role market reports (13 families)](https://lokerdollar.com/en/reports/roles?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
 - [Indonesia Quarterly Labor Market Report](https://lokerdollar.com/en/reports/indonesia-quarterly-market-report?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
@@ -182,7 +180,7 @@ back to your work.
 - [Indonesia IT Jobs vs Global Remote (2026)](https://lokerdollar.com/en/research/indonesia-it-jobs-vs-global-remote-2026?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
 - [AI-Skill Demand: Indonesia vs Global Remote (2026)](https://lokerdollar.com/en/research/ai-skill-demand-indonesia-vs-global-2026?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
 - [Remote ≠ Remote: The Skills That Open Global Work to Indonesians (2026)](https://lokerdollar.com/en/research/remote-geo-gap-indonesia-2026?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
-- [The Compliance Layer of the AI Hiring Stack (2026)](https://lokerdollar.com/en/research/ai-hiring-stack-2026?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
+- [Who can apply? Eligibility rules in remote job ads (2026)](https://lokerdollar.com/en/research/ai-hiring-stack-2026?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
 - [AI in Job Ads: Indonesia vs Global (2026)](https://lokerdollar.com/en/research/ai-in-job-ads-indonesia-vs-global-2026?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
 - [Cron vs LLM vs LangGraph vs Agent for Social Posts (2026)](https://lokerdollar.com/en/research/cron-vs-llm-vs-langgraph-vs-agent-2026?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
 - [Pandora's Box Ep. 1: AI and Southeast Asian Job Ads (2026)](https://lokerdollar.com/en/research/pandoras-box-ep1-ai-job-ads-2026?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
@@ -190,25 +188,11 @@ back to your work.
 - [Future of Jobs Index, Q3 2026 (pre-baseline)](https://lokerdollar.com/en/research/future-of-jobs-2026-q3?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
 - [Future of Jobs Index: every quarterly edition](https://lokerdollar.com/en/research/future-of-jobs?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
 
-## How it's built
-
-Postings are ingested continuously from employer sites and job feeds, normalised
-into one schema, then enriched — required skills, geo fit and Indonesia-fit
-notes are extracted per posting. This repo is regenerated **every week** from
-the live corpus; the push refuses to run if the active-role count falls below a
-sanity floor, so a broken pipeline shows up as a stale repo, never as a silently
-empty dataset.
-
-Not every schema column is enriched yet. The `Filled` column in the data
-dictionary is generated from the sample itself, so it tells you what landed this
-week rather than what was promised.
-
 ## License
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — see [`LICENSE`](LICENSE).
-Reuse, remix and resell your analysis freely, **with attribution** to
-[lokerdollar.com](https://lokerdollar.com/en?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12).
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), see [`LICENSE`](LICENSE). Reuse it, including commercially,
+**with attribution** to [lokerdollar.com](https://lokerdollar.com/en?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12).
 
 ---
 
-*README, CSV, schema and citation file are regenerated automatically every week — do not edit by hand.*
+*The README, tables, notebook, schema and citation file are generated every week. Do not edit them by hand.*
