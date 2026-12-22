@@ -1,0 +1,6 @@
+as_of,measure,segment,unit,count,n,share_pct,ci95_low,ci95_high
+2026-11-01,names_generative_ai,Malaysia,ads,138,6023,2.29,1.94,2.7
+2026-11-01,names_generative_ai,Thailand,ads,67,8522,0.79,0.62,1
+2026-11-01,names_generative_ai,Singapore,ads,14,1793,0.78,0.47,1.31
+2026-11-01,names_generative_ai,Philippines,ads,25,3357,0.74,0.5,1.1
+2026-11-01,names_generative_ai,Indonesia,ads,51,23706,0.22,0.16,0.28
