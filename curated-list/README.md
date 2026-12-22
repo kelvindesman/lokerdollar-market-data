@@ -1,91 +1,80 @@
-# Verified Remote USD Jobs — Indonesia
+# Remote jobs open to applicants in Indonesia
 
-> Auto-generated daily from the [Loker Dollar](https://lokerdollar.com/en?utm_source=github&utm_medium=referral&utm_campaign=curated_list) job corpus.
-> **Last updated: 2026-12-22.** 50 verified listings posted in the last 7 days.
+> Built every day from the [Loker Dollar](https://lokerdollar.com/en?utm_source=github&utm_medium=referral&utm_campaign=curated_list) job list.
+> **Last updated: 2026-12-22.** Showing 46 listings posted in the last 7 days (50 at most).
 
-## What "verified" means
+## How a job gets on this list
 
-Every row below passed two independent checks before being included — nothing
-here is a raw, unfiltered scrape:
+Every row is a remote job. On-site and hybrid jobs are left out. Each one also
+passed two checks:
 
-1. **Geo-eligibility** — the posting's full text was analyzed to confirm the
-   employer does not restrict the role to a specific country or region that
-   would exclude an Indonesia-based applicant. A listing worded "remote" but
-   scoped to a single foreign country (or a neighbouring region) is excluded
-   even though a keyword match alone would have let it through.
-2. **Still listed** — after we first saw it, the listing was checked again
-   at its original source within the last few days and was still there. A
-   listing that is merely new, or that we can no longer confirm, is left
-   out, not guessed at.
+1. **Open to Indonesia.** A program reads the ad and finds no rule that shuts
+   out people living in Indonesia. It can be wrong, so read the ad's own rules
+   before you apply.
+2. **Still listed.** After we first saw the job, we checked its source again
+   in the last 7 days and it was still there.
 
-Only roles that pass **both** checks, posted in the last 7 days, appear
-in the table below. This file refreshes every day, so a role that goes stale
-or gets filled simply drops off the next run.
+Pay is shown only when the job source gives it as a pay figure. Otherwise the
+column says "Not shown", even if the ad mentions pay in its text. A job we find
+closed is removed at the next daily update. Some may have closed since we last
+checked.
 
-## Verified listings (50)
+## Listings (46)
 
 | Job | Company | Remote | Pay | Posted |
 |---|---|---|---|---|
-| [Sales Promotor - Jawa Barat](https://lokerdollar.com/en/jobs/sales-promotor-jawa-barat-pt-intrias-mandiri-sejati--job_karirhub_01a299f9-dddf-726e-8c03-c996005fed6e?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT Intrias Mandiri Sejati | onsite | Not disclosed | 2026-12-21 |
-| [Sales Promotor - Bodebek & Karawang](https://lokerdollar.com/en/jobs/sales-promotor-bodebek-karawang-pt-intrias-mandiri-sejati--job_karirhub_01a299f9-de1e-72f3-b23f-d066d545c92d?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT Intrias Mandiri Sejati | onsite | Not disclosed | 2026-12-21 |
-| [Business Support Internship](https://lokerdollar.com/en/jobs/business-support-internship-batavia-business-solutions--job_karirhub_01a299f9-b34e-7186-afba-94cc97a6ab30?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Batavia Business Solutions | onsite | Not disclosed | 2026-12-21 |
-| [Staff Finance dan Accounting](https://lokerdollar.com/en/jobs/staff-finance-dan-accounting-pt-wahana-inovasi-terpadu--job_karirhub_01a299cd-39ef-7286-adfe-9221322a236c?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT. Wahana Inovasi Terpadu | onsite | Not disclosed | 2026-12-21 |
-| [Marketing Manager](https://lokerdollar.com/en/jobs/marketing-manager-grouplay-board-game--job_karirhub_01a299cd-3ae2-738c-b96e-d41e54c111ba?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Grouplay Board Game | onsite | IDR 5,000,000–6,000,000/monthly | 2026-12-21 |
-| [Operator](https://lokerdollar.com/en/jobs/operator-nurhalimah--job_karirhub_01a299cd-3b60-72bd-944e-a02decdd3b88?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | NURHALIMAH | onsite | Not disclosed | 2026-12-21 |
-| [Social Media Content Specialist](https://lokerdollar.com/en/jobs/social-media-content-specialist-kaya-bumbu--job_karirhub_01a299cd-0e1e-7030-b61e-feafbcd35687?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Kaya Bumbu | onsite | IDR 6,000,000–7,000,000/monthly | 2026-12-21 |
-| [Admin Accounting & Tax](https://lokerdollar.com/en/jobs/admin-accounting-tax-pt-andalan-tunggal-cemerlang--job_karirhub_01a299cd-0afe-71c6-a26f-7c1337a1fb86?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT Andalan Tunggal Cemerlang | onsite | Not disclosed | 2026-12-21 |
-| [Lead Teacher](https://lokerdollar.com/en/jobs/lead-teacher-starbright-playschool--job_karirhub_01a299cc-eeba-7042-bdfa-a82e2e4c5455?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Starbright Playschool | onsite | Not disclosed | 2026-12-21 |
-| [PPIC OFFICER](https://lokerdollar.com/en/jobs/ppic-officer-cv-kinaya-jaya-keke-group--job_karirhub_01a299cc-ab58-732c-bf94-5ed517a4ef95?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | CV Kinaya Jaya (Keke Group) | onsite | Not disclosed | 2026-12-21 |
-| [Content Creator](https://lokerdollar.com/en/jobs/content-creator-dm-wheels--job_karirhub_01a299cc-ad89-727f-b1c3-f120559f90e1?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | DM WHEELS | onsite | Not disclosed | 2026-12-21 |
-| [Sales Consultant (Banda Aceh)](https://lokerdollar.com/en/jobs/sales-consultant-banda-aceh-wuling-cemara--job_karirhub_01a299cc-7d07-7336-9d6b-3d121f46b018?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | WULING CEMARA | onsite | Not disclosed | 2026-12-21 |
-| [Akuntan Umum](https://lokerdollar.com/en/jobs/akuntan-umum-toko-lima-smart--job_karirhub_01a299cc-7fca-73cb-9ac5-2f40ff96b58d?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Toko Lima Smart | onsite | Not disclosed | 2026-12-21 |
-| [Desainer UI/UX](https://lokerdollar.com/en/jobs/desainer-uiux-pickolab-studio--job_karirhub_01a299cc-8049-70ab-9c0b-43eb0cbbfb80?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Pickolab Studio | onsite | Not disclosed | 2026-12-21 |
-| [Montir](https://lokerdollar.com/en/jobs/montir-adz-group-yk--job_karirhub_01a299cc-2b7a-72ca-88e2-6b37b7d30006?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | ADZ Group Yk | onsite | Not disclosed | 2026-12-21 |
-| [Head of Game Developer](https://lokerdollar.com/en/jobs/head-of-game-developer-pt-indonesia-satu-tujuh-group--job_karirhub_01a299cc-2c46-71f9-aaf0-7862544d1688?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT Indonesia Satu Tujuh Group | onsite | IDR 10,000,000–15,000,000/monthly | 2026-12-21 |
-| [Dairysta (Pramusaji) Cabang AEON Ciputra Tanggerang](https://lokerdollar.com/en/jobs/dairysta-pramusaji-cabang-aeon-ciputra-tanggerang-pt-sumoda-tama-berkah--job_karirhub_01a299cb-fadf-7103-b606-b2937437a89c?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT Sumoda Tama Berkah | onsite | Not disclosed | 2026-12-21 |
-| [R&D MECHANICAL DESIGN – EV & JIG (2D/3D)](https://lokerdollar.com/en/jobs/rd-mechanical-design-ev-jig-2d3d-pt-elesun-tech-indonesia--job_karirhub_01a299cb-f016-72b2-b589-18ab5e86f87c?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT Elesun Tech Indonesia | onsite | Not disclosed | 2026-12-21 |
-| [Sosmed Specialist Internship](https://lokerdollar.com/en/jobs/sosmed-specialist-internship-pt-konstruksi-indonesia-keren--job_karirhub_01a299cb-e327-73af-9f4c-c531f5f1c081?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT Konstruksi Indonesia Keren | onsite | Not disclosed | 2026-12-21 |
-| [Customer Service Perlengkapan](https://lokerdollar.com/en/jobs/customer-service-perlengkapan-pt-ventura-semesta-wisata-ventour--job_karirhub_01a299cb-d507-72f4-ac2d-3c64c0b63b72?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT VENTURA SEMESTA WISATA - (VENTOUR) | onsite | Not disclosed | 2026-12-21 |
-| [Content Creator](https://lokerdollar.com/en/jobs/content-creator-muhammad-agung-ashar--job_karirhub_01a299cb-d551-72f8-857f-c9b5a0bddc7d?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | MUHAMMAD AGUNG ASHAR | onsite | Not disclosed | 2026-12-21 |
-| [Children Book Illustrator](https://lokerdollar.com/en/jobs/children-book-illustrator-ruma-roka--job_karirhub_01a299cb-cd69-7231-888f-9c99c2db4a1d?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Ruma Roka | onsite | Not disclosed | 2026-12-21 |
-| [Teller (Mojokerto)](https://lokerdollar.com/en/jobs/teller-mojokerto-raja-beli-emas--job_karirhub_01a299cb-c2dd-72ee-aef3-fc7b04f3d67d?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Raja Beli Emas | onsite | Not disclosed | 2026-12-21 |
-| [Driver distributor](https://lokerdollar.com/en/jobs/driver-distributor-sarana-corp--job_karirhub_01a299cb-c38c-70e0-9c5f-c567d078b8d4?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | SARANA CORP | onsite | Not disclosed | 2026-12-21 |
-| [Personal Trainer](https://lokerdollar.com/en/jobs/personal-trainer-klinik-dr-angga--job_karirhub_01a299cb-c413-71b8-ba9b-d7ceed38db13?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | klinik dr. Angga | onsite | Not disclosed | 2026-12-21 |
-| [Content creator](https://lokerdollar.com/en/jobs/content-creator-pt-elman-berkah-perkasa--job_karirhub_01a299cb-b77f-71f4-b0f2-4399cd4db145?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT ELMAN BERKAH PERKASA | onsite | IDR 4,000,000–5,000,000/monthly | 2026-12-21 |
-| [IBM MAXIMO Engineer (Junior / Middle / Expert)](https://lokerdollar.com/en/jobs/ibm-maximo-engineer-junior-middle-expert-mgs-indonesia--job_karirhub_01a299cb-b7a8-7308-9f8a-25bebd727008?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | MGS Indonesia | onsite | Not disclosed | 2026-12-21 |
-| [Staff Gudang](https://lokerdollar.com/en/jobs/staff-gudang-jus-antara--job_karirhub_01a299cb-a34d-71a0-8bea-559ab9efacf8?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Jus Antara | onsite | Not disclosed | 2026-12-21 |
-| [Maintenance Shift Leader](https://lokerdollar.com/en/jobs/maintenance-shift-leader-pt-bumi-indus-padma-jaya--job_karirhub_01a299cb-9bb8-7307-9f5c-4a27864ae568?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT Bumi Indus Padma Jaya | onsite | Not disclosed | 2026-12-21 |
-| [Handling Clipper Tiebymin](https://lokerdollar.com/en/jobs/handling-clipper-tiebymin-tiebymin--job_karirhub_01a299cb-8b34-73f5-9575-6de8e910f1a6?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Tiebymin | onsite | Not disclosed | 2026-12-21 |
-| [Operational Staff Freight Forwarding (SURABAYA Office)](https://lokerdollar.com/en/jobs/operational-staff-freight-forwarding-surabaya-office-pt-king-freight-logistics-indonesia--job_karirhub_01a299cb-8c66-717c-8056-6c6b707dbc92?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT. King Freight Logistics Indonesia | onsite | IDR 4,000,000–5,300,000/monthly | 2026-12-21 |
-| [Leader Rumah Jahit](https://lokerdollar.com/en/jobs/leader-rumah-jahit-pt-aryakamala-indonesia-grup--job_karirhub_01a299cb-895c-72b7-8ad5-c68b7f27b22b?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT Aryakamala Indonesia Grup | onsite | Not disclosed | 2026-12-21 |
-| [kol specialist](https://lokerdollar.com/en/jobs/kol-specialist-tiebymin--job_karirhub_01a299cb-5321-72fc-9454-c20349503f0b?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Tiebymin | onsite | Not disclosed | 2026-12-21 |
-| [HRD & GA Supervisor (Retail Toys) – BNS Hype](https://lokerdollar.com/en/jobs/hrd-ga-supervisor-retail-toys-bns-hype-pt-stakom-trijaya-andala--job_karirhub_01a299cb-3d74-7000-98de-ebb2980d5e0e?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT Stakom Trijaya Andala | onsite | IDR 6,500,000–8,500,000/monthly | 2026-12-21 |
-| [Waiter / Waitress](https://lokerdollar.com/en/jobs/waiter-waitress-rm-padang-cahayo-bulan--job_karirhub_01a299cb-3f8b-7364-94a1-af7ae66d749c?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | RM. Padang Cahayo Bulan | onsite | Not disclosed | 2026-12-21 |
-| [Marketing](https://lokerdollar.com/en/jobs/marketing-astra-motor-honda-cab-bone--job_karirhub_01a299cb-31c0-704b-a38f-1d03afc27e3a?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Astra motor honda cab bone | onsite | Not disclosed | 2026-12-21 |
-| [Security Reguler](https://lokerdollar.com/en/jobs/security-reguler-venza-fashion-store--job_karirhub_01a299cb-31c8-73c8-bfbc-1005ca0a46b6?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Venza Fashion Store | onsite | Not disclosed | 2026-12-21 |
-| [QA & Improvement Staff](https://lokerdollar.com/en/jobs/qa-improvement-staff-pt-ayodya-dialog-semesta--job_karirhub_01a299cb-31d3-71a7-8bbf-e75e4dbb13df?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT. Ayodya Dialog Semesta | onsite | IDR 5,000,000–5,500,000/monthly | 2026-12-21 |
-| [Beauty Consultant](https://lokerdollar.com/en/jobs/beauty-consultant-ederma-clinic-jakarta--job_karirhub_01a299cb-19df-7251-924f-9ca419b9aa0f?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Ederma Clinic Jakarta | onsite | Not disclosed | 2026-12-21 |
-| [Business development](https://lokerdollar.com/en/jobs/business-development-annyeong-bless--job_karirhub_01a299cb-1a45-72ed-b25a-3d4a5855a04c?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Annyeong Bless | onsite | IDR 5,000,000–6,000,000/monthly | 2026-12-21 |
-| [Guru bahasa jepang](https://lokerdollar.com/en/jobs/guru-bahasa-jepang-lpk-nhk-japanese-course--job_karirhub_01a299cb-1a7d-72ac-b780-c11cc697e259?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Lpk NHK japanese course | onsite | Not disclosed | 2026-12-21 |
-| [Support Operasional Outlet](https://lokerdollar.com/en/jobs/support-operasional-outlet-pt-makan-ikan-indonesia--job_karirhub_01a299cb-0866-733d-b852-6ffae009cc78?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT. MAKAN IKAN INDONESIA | onsite | Not disclosed | 2026-12-21 |
-| [Driver Direksi - Area Jabodetabek](https://lokerdollar.com/en/jobs/driver-direksi-area-jabodetabek-nusantara-sakti-group--job_karirhub_01a299ca-fd5f-7311-a81c-a0e08fe621b4?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Nusantara Sakti Group | onsite | IDR 5,000,000–5,700,000/monthly | 2026-12-21 |
-| [Cashier](https://lokerdollar.com/en/jobs/cashier-warung-meating-bali--job_karirhub_01a299ca-f237-7069-a4f7-2f787e18a9e4?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Warung Meating Bali | onsite | Not disclosed | 2026-12-21 |
-| [SALES EXECUTIVE BANDUNG](https://lokerdollar.com/en/jobs/sales-executive-bandung-pt-trijata-nusa-tritanu--job_karirhub_01a299ca-ee0e-70ac-b6f7-dec1ee0e96db?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT Trijata Nusa (TRITANU) | onsite | IDR 4,500,000–5,000,000/monthly | 2026-12-21 |
-| [Customer Service](https://lokerdollar.com/en/jobs/customer-service-huntstreet--job_karirhub_01a299ca-e75e-71f5-983b-031ae0eec958?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Huntstreet | onsite | IDR 5,000,000–6,000,000/monthly | 2026-12-21 |
-| [Tenaga Kesehatan Ayam](https://lokerdollar.com/en/jobs/tenaga-kesehatan-ayam-bukit-kapur--job_karirhub_01a299ca-e882-7306-bdda-da32c51e4c4c?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Bukit Kapur | onsite | Not disclosed | 2026-12-21 |
-| [Content Creator](https://lokerdollar.com/en/jobs/content-creator-sellmoid--job_karirhub_01a299ca-d884-723c-b04f-031a785131f4?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Sellmo.id | onsite | IDR 4,000,000–5,000,000/monthly | 2026-12-21 |
-| [Manager Restoran](https://lokerdollar.com/en/jobs/manager-restoran-pt-sukses-jaya-intertama--job_karirhub_01a299ca-ccca-71ed-bb85-021f234dcc3c?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT. SUKSES JAYA INTERTAMA | onsite | IDR 4,000,000–5,000,000/monthly | 2026-12-21 |
-| [eyelash therapist](https://lokerdollar.com/en/jobs/eyelash-therapist-amaranthy--job_karirhub_01a299ca-cd82-7397-971a-68c11038bed3?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Amaranthy | onsite | Not disclosed | 2026-12-21 |
+| [Community Growth Intern](https://lokerdollar.com/en/jobs/community-growth-intern-freelancercom--job_freelancer_40877989?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Freelancer.com | worldwide | Not shown | 2026-12-21 |
+| [Senior Product Marketing Manager](https://lokerdollar.com/en/jobs/senior-product-marketing-manager-mailerlite--job_recruitee_mailerlite_2885041?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | MailerLite | worldwide | USD 55,000–75,000/yearly | 2026-12-21 |
+| [Merchandiser - PT Bionic Natura](https://lokerdollar.com/en/jobs/merchandiser-pt-bionic-natura-pt-propan-raya-icc--job_kitalulus_AXKybhSSLfN?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT Propan Raya ICC | regional | Not shown | 2026-12-21 |
+| [Onboarding Specialist, Hotels (APAC, Full-time Contract)](https://lokerdollar.com/en/jobs/onboarding-specialist-hotels-apac-full-time-contract-valsoft-corporation--job_himalayas_256d11370f0ae5cd?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Valsoft Corporation | regional | Not shown | 2026-12-19 |
+| [D&M Medical Sales Specialist](https://lokerdollar.com/en/jobs/dm-medical-sales-specialist-danaher--job_himalayas_764c40e331d400f9?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Danaher | regional | Not shown | 2026-12-19 |
+| [Regional Technical Service Veterinarian-Asia Pacific Region](https://lokerdollar.com/en/jobs/regional-technical-service-veterinarian-asia-pacific-region-aviagen-inc--job_himalayas_bd0f00a79d2e7cfd?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Aviagen Inc | regional | Not shown | 2026-12-19 |
+| [Growth Marketing Manager, Platform (Developer Tools)](https://lokerdollar.com/en/jobs/growth-marketing-manager-platform-developer-tools-bitrise--job_himalayas_68aab44e2c73e12c?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Bitrise | worldwide | Not shown | 2026-12-19 |
+| [TikTok Creator: Lifestyle and Food Content (Asia)](https://lokerdollar.com/en/jobs/tiktok-creator-lifestyle-and-food-content-asia-rainforest-alliance--job_himalayas_8109b451c901c867?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Rainforest Alliance | regional | Not shown | 2026-12-19 |
+| [AI Research Engineer (Model Compression & Quantization) - 100% Remote Worldwide](https://lokerdollar.com/en/jobs/ai-research-engineer-model-compression-quantization-100-remote-worldwide-tether--job_arbeitnow_ai-research-engineer-model-compr?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Tether | worldwide | Not shown | 2026-12-18 |
+| [Financial Data Sales Associate, APAC](https://lokerdollar.com/en/jobs/financial-data-sales-associate-apac-databento--job_greenhouse_databento_7507651?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Databento | remote-region | Not shown | 2026-12-18 |
+| [Magang Asisten Pribadi](https://lokerdollar.com/en/jobs/magang-asisten-pribadi-indonesian-acting-school--job_kitalulus_yCRB4ThhKPA?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Indonesian Acting School | regional | Not shown | 2026-12-18 |
+| [Business Copywriter and Storyteller](https://lokerdollar.com/en/jobs/business-copywriter-and-storyteller-kinship-ventures--job_himalayas_44d38895a1b239db?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Kinship Ventures | worldwide | USD 15–20/hourly | 2026-12-18 |
+| [Atlantic Fellows for Racial Equity (AFRE) Fellowship Experience 2027–2028 at 21Hundred (Up to $10,000)](https://lokerdollar.com/en/jobs/atlantic-fellows-for-racial-equity-afre-fellowship-experience-20272028-at-21hundred-up-to-10000-after-school-africa--job_fellowshiprss_p_2027_atlantic_equity_experience_fellows_fellowship_racial?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | After School Africa | worldwide | Not shown | 2026-12-18 |
+| [Sales Promotor Elektronik (Polytron Indramayu)](https://lokerdollar.com/en/jobs/sales-promotor-elektronik-polytron-indramayu-pt-mitra-berkat-abadi--job_kitalulus_fnxurI88N2j?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT Mitra Berkat Abadi | regional | Not shown | 2026-12-18 |
+| [Corporate Sales Executive](https://lokerdollar.com/en/jobs/corporate-sales-executive-pt-utama-karya-sentosa--job_kitalulus_yCRUeThhKPA?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT Utama Karya Sentosa | regional | Not shown | 2026-12-18 |
+| [Sales Development Representa,ve (SDR)](https://lokerdollar.com/en/jobs/sales-development-representave-sdr-salescodeai--job_himalayas_a50075956ca30edb?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Salescode.ai | regional | USD 600–1,000/monthly | 2026-12-17 |
+| [Language Expert](https://lokerdollar.com/en/jobs/language-expert-opentrain-ai--job_jooble_-2753329625585375000?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | OpenTrain AI | worldwide | Not shown | 2026-12-17 |
+| [AI Researcher (100% remote - Worldwide)](https://lokerdollar.com/en/jobs/ai-researcher-100-remote-worldwide-tether--job_recruitee_tether_2878542?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Tether | remote-region | Not shown | 2026-12-17 |
+| [Sosial Media Analis](https://lokerdollar.com/en/jobs/sosial-media-analis-mera-wellness--job_kitalulus_9DWcaYrrTnL?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | MERA WELLNESS | regional | IDR 2,000,000–3,000,000/monthly | 2026-12-17 |
+| [SUPERVISOR SALES](https://lokerdollar.com/en/jobs/supervisor-sales-myrepublic-semarang--job_kitalulus_ndUuEo66KVB?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | MyRepublic Semarang | regional | Not shown | 2026-12-17 |
+| [Japanese Language \| Tax, Accounting & Auditing Specialist (SME) - AI Evaluator](https://lokerdollar.com/en/jobs/japanese-language-tax-accounting-auditing-specialist-sme-ai-evaluator-volga-partners--job_workable_9ba5fb63900ff32d?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Volga Partners | worldwide | Not shown | 2026-12-17 |
+| [AI Evaluator - Musicologists, Music Theorists & Researchers (3-7 Yrs) \| Asia](https://lokerdollar.com/en/jobs/ai-evaluator-musicologists-music-theorists-researchers-3-7-yrs-asia-volga-partners--job_workable_d6dba64f80f16391?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Volga Partners | regional | Not shown | 2026-12-16 |
+| [AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) \| Asia](https://lokerdollar.com/en/jobs/ai-evaluator-senior-music-producers-audio-engineers-7-yrs-asia-volga-partners--job_workable_b736716e7caa1196?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Volga Partners | regional | Not shown | 2026-12-16 |
+| [Indonesian Language \| Tax, Accounting & Auditing Specialist (SME) - AI Evaluator](https://lokerdollar.com/en/jobs/indonesian-language-tax-accounting-auditing-specialist-sme-ai-evaluator-volga-partners--job_workable_61c6d118329cdaa4?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Volga Partners | regional | Not shown | 2026-12-16 |
+| [Indonesian Language \| Legal Subject Matter Expert (SME) - AI Evaluator](https://lokerdollar.com/en/jobs/indonesian-language-legal-subject-matter-expert-sme-ai-evaluator-volga-partners--job_workable_2ff7b7bda6cf262b?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Volga Partners | regional | Not shown | 2026-12-16 |
+| [General Manager / Head of Operations](https://lokerdollar.com/en/jobs/general-manager-head-of-operations-kinship-ventures--job_himalayas_04bc6ce678cd3014?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Kinship Ventures | worldwide | USD 6,000–7,500/monthly | 2026-12-16 |
+| [TEKNISI GEDUNG](https://lokerdollar.com/en/jobs/teknisi-gedung-pt-armada-auto-tara--job_kitalulus_kSuLxpOOmWN?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | PT Armada Auto Tara | regional | IDR 5,000,000–6,000,000/monthly | 2026-12-16 |
+| [APAC \| Minecraft (  Philippines,Indonesia,Malaysia  )](https://lokerdollar.com/en/jobs/apac-minecraft-philippinesindonesiamalaysia-kodland--job_himalayas_e91121c299f0cb90?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Kodland | regional | Not shown | 2026-12-16 |
+| [Indonesia marketing executive/junior media buyer](https://lokerdollar.com/en/jobs/indonesia-marketing-executivejunior-media-buyer-alpha-iota-bpo--job_himalayas_7e5afa6a61854a08?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Alpha Iota BPO | regional | Not shown | 2026-12-16 |
+| [Mango Live Russian Language Coach  -  Contract (Part-time)](https://lokerdollar.com/en/jobs/mango-live-russian-language-coach-contract-part-time-mango-languages--job_lever_mangolanguage_50f7ea97-e117-45ba-a97b-3be7f16c1fd1?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Mango Languages | remote-region | Not shown | 2026-12-15 |
+| [Independent Contractor – Cybersecurity Market Research Analysts](https://lokerdollar.com/en/jobs/independent-contractor-cybersecurity-market-research-analysts-frost-sullivan--job_himalayas_9264034abcd869e8?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Frost & Sullivan | regional | Not shown | 2026-12-15 |
+| [Freelance Transcriptionist - Indonesian (Indonesia)](https://lokerdollar.com/en/jobs/freelance-transcriptionist-indonesian-indonesia-perle--job_jooble_2881122231185159700?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Perle | worldwide | Not shown | 2026-12-15 |
+| [IT SAP Finance Specialist, ERP (FI/CO)](https://lokerdollar.com/en/jobs/it-sap-finance-specialist-erp-fico-danaher--job_himalayas_c57e170a852a9d28?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Danaher | regional | Not shown | 2026-12-15 |
+| [ASEAN Future Catalyst Fellowship (AFCF) 2027 (10-Week Online Tech-for-Impact Fellowship)](https://lokerdollar.com/en/jobs/asean-future-catalyst-fellowship-afcf-2027-10-week-online-tech-for-impact-fellowship-after-school-africa--job_fellowshiprss_p_2027_asean_catalyst_fellowship_future?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | After School Africa | worldwide | Not shown | 2026-12-15 |
+| [Berkeley Physics Tournament (BPT Online & BPT Berkeley) 2027 Physics Competition](https://lokerdollar.com/en/jobs/berkeley-physics-tournament-bpt-online-bpt-berkeley-2027-physics-competition-after-school-africa--job_fellowshiprss_p_2027_berkeley_competition_physics_tournament?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | After School Africa | worldwide | Not shown | 2026-12-15 |
+| [Senior Project Manager (Creative & Social)](https://lokerdollar.com/en/jobs/senior-project-manager-creative-social-maker-lab--job_workable_0af0e4d7fc704c79?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Maker Lab | regional | Not shown | 2026-12-15 |
+| [Product Lead - Analytics & OLAP](https://lokerdollar.com/en/jobs/product-lead-analytics-olap-supabase--job_ashby_Supabase_0cb7cb9d-adf2-4820-975e-f4ddd2028b01?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Supabase | worldwide | Not shown | 2026-12-15 |
+| [ADMIN EDITOR](https://lokerdollar.com/en/jobs/admin-editor-erde-creative-indonesia--job_kitalulus_r1yZ3xSSC4p?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | ERDE CREATIVE INDONESIA | regional | IDR 1,800,000–2,500,000/monthly | 2026-12-15 |
+| [Commercial Consultant](https://lokerdollar.com/en/jobs/commercial-consultant-avomind--job_workable_0dd27b3c1bfbf3a0?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Avomind | regional | Not shown | 2026-12-15 |
+| [Qur'anic Tutor - Gresik](https://lokerdollar.com/en/jobs/quranic-tutor-gresik-albataid--job_kitalulus_yCDF7ThhKPA?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Albata.id | regional | Not shown | 2026-12-15 |
+| [Qur'anic Tutor - Bandung](https://lokerdollar.com/en/jobs/quranic-tutor-bandung-albataid--job_kitalulus_NJFsxMoozTl?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Albata.id | regional | Not shown | 2026-12-15 |
+| [Qur'anic Tutor - Yogyakarta](https://lokerdollar.com/en/jobs/quranic-tutor-yogyakarta-albataid--job_kitalulus_thq7ZknnjGa?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Albata.id | regional | Not shown | 2026-12-15 |
+| [Qur'anic Tutor - Malang](https://lokerdollar.com/en/jobs/quranic-tutor-malang-albataid--job_kitalulus_AXsr1hSSLfN?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Albata.id | regional | Not shown | 2026-12-15 |
+| [Qur'anic Tutor - Surabaya](https://lokerdollar.com/en/jobs/quranic-tutor-surabaya-albataid--job_kitalulus_8kQuKsZZ2Il?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Albata.id | regional | Not shown | 2026-12-15 |
+| [Qur'anic Tutor - Sidoarjo](https://lokerdollar.com/en/jobs/quranic-tutor-sidoarjo-albataid--job_kitalulus_Di6egR99uKr?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Albata.id | regional | Not shown | 2026-12-15 |
+| [English Voice Writer (Contract Position)](https://lokerdollar.com/en/jobs/english-voice-writer-contract-position-talentpairing--job_himalayas_d38e175f2da7aa85?utm_source=github&utm_medium=referral&utm_campaign=curated_list) | Talentpairing | worldwide | Not shown | 2026-12-15 |
 
 ## Submit a listing
 
-Open a pull request against this repo proposing a role we haven't found yet
-(add a row to the table in this file, or just describe it in the PR description) —
-that's how we hear about it. A maintainer reviews every submission by hand;
-once it passes the same two checks described above, it goes live on the job
-board and appears here automatically on the next daily refresh. Submission
-PRs aren't merged directly (this file regenerates on its own schedule), but
-every one gets a reply.
+Open a pull request to tell us about a role we haven't found. A maintainer
+reads every one by hand and replies. A submitted role may appear on the job
+board without appearing on this list.
 
 ## License
 
@@ -96,4 +85,4 @@ freely with attribution to [lokerdollar.com](https://lokerdollar.com/en?utm_sour
 ---
 
 *This file is regenerated automatically every day — edits will be
-overwritten on the next run. To add a listing, open a PR as described above.*
+overwritten on the next run. To suggest a listing, open a PR as described above.*
