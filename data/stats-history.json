@@ -4,118 +4,143 @@
     "total": 5099,
     "with_salary": 750,
     "salary_pct": 14.7,
-    "companies": 1482
+    "companies": 1482,
+    "counts": "all_active_ads"
   },
   {
     "date": "2026-09-07",
     "total": 5600,
     "with_salary": 942,
     "salary_pct": 16.8,
-    "companies": 1410
+    "companies": 1410,
+    "counts": "all_active_ads"
   },
   {
     "date": "2026-09-14",
     "total": 5398,
     "with_salary": 945,
     "salary_pct": 17.5,
-    "companies": 1402
+    "companies": 1402,
+    "counts": "all_active_ads"
   },
   {
     "date": "2026-09-21",
     "total": 5252,
     "with_salary": 941,
     "salary_pct": 17.9,
-    "companies": 1395
+    "companies": 1395,
+    "counts": "all_active_ads"
   },
   {
     "date": "2026-09-28",
     "total": 5107,
     "with_salary": 918,
     "salary_pct": 18,
-    "companies": 1371
+    "companies": 1371,
+    "counts": "all_active_ads"
   },
   {
     "date": "2026-10-05",
     "total": 5088,
     "with_salary": 943,
     "salary_pct": 18.5,
-    "companies": 1424
+    "companies": 1424,
+    "counts": "all_active_ads"
   },
   {
     "date": "2026-10-12",
     "total": 3846,
     "with_salary": 423,
     "salary_pct": 11,
-    "companies": 1404
+    "companies": 1404,
+    "counts": "all_active_ads"
   },
   {
     "date": "2026-10-19",
     "total": 4537,
     "with_salary": 654,
     "salary_pct": 14.4,
-    "companies": 1615
+    "companies": 1615,
+    "counts": "all_active_ads"
   },
   {
     "date": "2026-10-26",
     "total": 8795,
     "with_salary": 1444,
     "salary_pct": 16.4,
-    "companies": 3413
+    "companies": 3413,
+    "counts": "all_active_ads"
   },
   {
     "date": "2026-11-02",
     "total": 11652,
     "with_salary": 2090,
     "salary_pct": 17.9,
-    "companies": 4493
+    "companies": 4493,
+    "counts": "all_active_ads"
   },
   {
     "date": "2026-11-09",
     "total": 15048,
     "with_salary": 2770,
     "salary_pct": 18.4,
-    "companies": 5926
+    "companies": 5926,
+    "counts": "all_active_ads"
   },
   {
     "date": "2026-11-16",
     "total": 18545,
     "with_salary": 3559,
     "salary_pct": 19.2,
-    "companies": 7296
+    "companies": 7296,
+    "counts": "all_active_ads"
   },
   {
     "date": "2026-11-23",
     "total": 21494,
     "with_salary": 4125,
     "salary_pct": 19.2,
-    "companies": 8403
+    "companies": 8403,
+    "counts": "all_active_ads"
   },
   {
     "date": "2026-11-30",
     "total": 22029,
     "with_salary": 4326,
     "salary_pct": 19.6,
-    "companies": 8557
+    "companies": 8557,
+    "counts": "all_active_ads"
   },
   {
     "date": "2026-12-07",
     "total": 20594,
     "with_salary": 4498,
     "salary_pct": 21.8,
-    "companies": 7909
+    "companies": 7909,
+    "counts": "all_active_ads"
   },
   {
     "date": "2026-12-14",
     "total": 4460,
     "with_salary": 693,
     "salary_pct": 15.5,
-    "companies": 1398
+    "companies": 1398,
+    "counts": "remote_ads"
   },
   {
     "date": "2026-12-21",
     "total": 10609,
     "with_salary": 3052,
     "salary_pct": 28.8,
-    "companies": 2411
+    "companies": 2411,
+    "counts": "remote_ads"
+  },
+  {
+    "date": "2026-12-22",
+    "total": 10445,
+    "with_salary": 3063,
+    "salary_pct": 29.3,
+    "companies": 2383,
+    "counts": "remote_ads"
   }
 ]
