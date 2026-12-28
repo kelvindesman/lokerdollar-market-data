@@ -142,5 +142,13 @@
     "salary_pct": 29.3,
     "companies": 2383,
     "counts": "remote_ads"
+  },
+  {
+    "date": "2026-12-28",
+    "total": 11472,
+    "with_salary": 3842,
+    "salary_pct": 33.5,
+    "companies": 2421,
+    "counts": "remote_ads"
   }
 ]
