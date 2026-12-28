@@ -3,8 +3,8 @@
   "title": "Loker Dollar Remote Job Market Data: aggregate tables",
   "description": "Three small aggregate tables computed from job ads: how many remote ads state pay, how many say who may apply, and how often ads name generative AI in five Southeast Asian markets. Counts and shares with sample sizes and 95% intervals. No job-ad rows.",
   "homepage": "https://lokerdollar.com/en/data?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12",
-  "version": "2026.12.22",
-  "created": "2026-12-22T00:00:00Z",
+  "version": "2026.12.28",
+  "created": "2026-12-28T00:00:00Z",
   "keywords": [
     "jobs",
     "remote-work",
