@@ -1,37 +1,37 @@
 # Remote job ads: pay, eligibility and AI mentions
 
-![updated](https://img.shields.io/badge/updated-2026--12--22-2ea043)
+![updated](https://img.shields.io/badge/updated-2026--12--28-2ea043)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22168464-1f6feb)](https://doi.org/10.5281/zenodo.22168464)
 ![license](https://img.shields.io/badge/license-CC--BY--4.0-blue)
 ![format](https://img.shields.io/badge/format-Frictionless_datapackage-8957e5)
 
-**29.3% of the 10,445 active remote job ads we hold state pay. In August 2026, 77.2% did not say who may apply.**
+**33.5% of the 11,472 active remote job ads we hold state pay. In August 2026, 77.2% did not say who may apply.**
 
 This repo holds three small tables computed by [Loker Dollar](https://lokerdollar.com/en?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12) from job ads. Every row has a count, a sample size,
-a date and a 95% range. There are no job ads in here, only counts and shares.
+a date and a 95% range. The tables hold no job ads, only counts and shares.
 
-**Last updated: 2026-12-22.** The pay table is recomputed every week. The other two are dated snapshots.
+**Last updated: 2026-12-28.** The pay table is recomputed every week. The other two are dated snapshots.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kelvindesman/lokerdollar-market-data/blob/main/examples/quickstart.ipynb)
 
 ## What the tables show
 
-### 1. Pay: 29.3% of remote ads state it
+### 1. Pay: 33.5% of remote ads state it
 
-As of 2026-12-22, 3,063 of 10,445 active remote ads state pay
-(95% range 28.5–30.2%). Counted by employer, 638 of 2,383
-(26.8%) state it in at least one ad. Pay we estimated ourselves is not counted.
+As of 2026-12-28, 3,842 of 11,472 active remote ads state pay
+(95% range 32.6–34.4%). Counted by employer, 791 of 2,421
+(32.7%) state it in at least one ad. Pay we estimated ourselves is not counted.
 
 Among the ads that state pay, by currency:
 
 | Currency | Ads | Out of | Share | 95% range |
 | --- | ---: | ---: | ---: | ---: |
-| USD | 2,717 | 3,063 | 88.7% | 87.5–89.8% |
-| CAD | 137 | 3,063 | 4.5% | 3.8–5.3% |
-| EUR | 101 | 3,063 | 3.3% | 2.7–4% |
-| GBP | 37 | 3,063 | 1.2% | 0.9–1.7% |
-| SGD | 22 | 3,063 | 0.7% | 0.5–1.1% |
-| IDR | 21 | 3,063 | 0.7% | 0.4–1% |
+| USD | 3,394 | 3,842 | 88.3% | 87.3–89.3% |
+| CAD | 215 | 3,842 | 5.6% | 4.9–6.4% |
+| EUR | 112 | 3,842 | 2.9% | 2.4–3.5% |
+| GBP | 60 | 3,842 | 1.6% | 1.2–2% |
+| SGD | 15 | 3,842 | 0.4% | 0.2–0.6% |
+| AUD | 11 | 3,842 | 0.3% | 0.2–0.5% |
 
 Currencies with fewer than 10 ads or 3 employers are left out, so the rows need not add up to 100%.
 The share depends on which career pages we collect, so read it as a description of these ads, not of all hiring.
@@ -110,11 +110,10 @@ All three CSV files in `data/` share these columns. Schema: [`datapackage.json`]
 
 These rows show how many ads we hold, not how big the job market is. When we add or lose a source, they move.
 
-Since the week before: **-164** active remote ads, and the share that state pay moved **+0.5 points**.
+Since the week before: **+1,027** active remote ads, and the share that state pay moved **+4.2 points**.
 
 | Week of | What is counted | Active ads | State pay | Share | Employers |
 | --- | --- | ---: | ---: | ---: | ---: |
-| 2026-11-09 | all ads, on-site included | 15,048 | 2,770 | 18.4% | 5,926 |
 | 2026-11-16 | all ads, on-site included | 18,545 | 3,559 | 19.2% | 7,296 |
 | 2026-11-23 | all ads, on-site included | 21,494 | 4,125 | 19.2% | 8,403 |
 | 2026-11-30 | all ads, on-site included | 22,029 | 4,326 | 19.6% | 8,557 |
@@ -122,6 +121,7 @@ Since the week before: **-164** active remote ads, and the share that state pay 
 | 2026-12-14 | remote ads only | 4,460 | 693 | 15.5% | 1,398 |
 | 2026-12-21 | remote ads only | 10,609 | 3,052 | 28.8% | 2,411 |
 | 2026-12-22 | remote ads only | 10,445 | 3,063 | 29.3% | 2,383 |
+| 2026-12-28 | remote ads only | 11,472 | 3,842 | 33.5% | 2,421 |
 
 - **14 December 2026: the count changed.** Earlier rows count every active ad in our collection, on-site jobs included. When we checked on 14 December, 16,445 of 20,982 active ads (78%) were on-site. From that date the rows count remote ads only. The two parts cannot be compared.
 - **21 December 2026: we collected from more places.** During the week before, we added many employer career pages. Of the 10,415 remote ads active on 22 December, 6,276 were first collected after 14 December. The rise from 4,460 to 10,609 mostly shows wider collection. It does not show that hiring doubled.
@@ -141,7 +141,7 @@ and cells under 10 ads or 3 employers are withheld. A commercial licence lets yo
 Attribution is the licence condition. Paste this wherever you publish a chart or a number from it:
 
 ```html
-Source: <a href="https://lokerdollar.com/en/data">Loker Dollar Remote Job Market Data</a> (CC BY 4.0), retrieved 2026-12-22.
+Source: <a href="https://lokerdollar.com/en/data">Loker Dollar Remote Job Market Data</a> (CC BY 4.0), retrieved 2026-12-28.
 ```
 
 ```bibtex
@@ -152,7 +152,7 @@ Source: <a href="https://lokerdollar.com/en/data">Loker Dollar Remote Job Market
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.22168464},
   url       = {https://lokerdollar.com/en/data},
-  note      = {Version 2026-12-22. CC BY 4.0}
+  note      = {Version 2026-12-28. CC BY 4.0}
 }
 ```
 
@@ -173,6 +173,7 @@ Built something with this? [Open a showcase issue](https://github.com/kelvindesm
 - [Charts to cite and embed](https://lokerdollar.com/en/reports/charts?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
 - [Remote hiring data](https://lokerdollar.com/en/remote-hiring-data?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
 - [Skills employers ask for](https://lokerdollar.com/en/insights/skills?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
+- [Cover letters on 2,999 job application forms: 85% have the box, 2.5% require it](https://lokerdollar.com/en/research/job-application-form-questions-2026?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
 - [Remote tech jobs for juniors in 2026: 6 of 499 Cloud/DevOps and AI engineer ads say junior](https://lokerdollar.com/en/research/remote-tech-jobs-for-juniors-2026?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
 - [WEF's job forecasts, one year in: in share of job ads, 7 of 20 held and 5 went the other way](https://lokerdollar.com/en/research/wef-future-of-jobs-scorecard-2026?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
 - [Job Ad Red Flags Index: hidden pay, culture wording and age caps in job ads, global and Indonesia](https://lokerdollar.com/en/research/job-ad-red-flags?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=market_data_2026_12)
