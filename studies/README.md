@@ -4,6 +4,7 @@ Counts and shares only: no job ads, no employer names, no applicants. Each study
 
 | Published | Study and method | File |
 | --- | --- | --- |
+| 2026-12-31 | [The 2026 job market: seven things people assume, checked](https://lokerdollar.com/en/research/job-market-2026-year-in-review?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=studies_2026) | [job-market-2026-year-in-review.csv](job-market-2026-year-in-review.csv) |
 | 2026-12-28 | [Remote job ads that say any country, by role](https://lokerdollar.com/en/research/remote-jobs-any-country-2026?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=studies_2026) | [remote-jobs-any-country-2026-12.csv](remote-jobs-any-country-2026-12.csv) |
 | 2026-12-28 | [Who can apply to 92 remote sales job ads](https://lokerdollar.com/en/research/remote-sales-jobs-2026?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=studies_2026) | [remote-sales-jobs-2026-12.csv](remote-sales-jobs-2026-12.csv) |
 | 2026-12-28 | [Who can apply to remote AI building and AI training jobs](https://lokerdollar.com/en/research/remote-ai-jobs-2026?utm_source=github_data_teaser&utm_medium=referral&utm_campaign=studies_2026) | [remote-ai-jobs-2026-12.csv](remote-ai-jobs-2026-12.csv) |

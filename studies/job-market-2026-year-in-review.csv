@@ -1,0 +1,44 @@
+check,figure,count,out_of,percent,period,study
+remote_ads_who_can_apply,anywhere,8,259,3.1,2026-10-28 to 2026-12-26,remote-ui-ux-jobs-2026; remote-sales-jobs-2026; remote-ai-jobs-2026
+remote_ads_who_can_apply,named_countries,197,259,76.1,2026-10-28 to 2026-12-26,remote-ui-ux-jobs-2026; remote-sales-jobs-2026; remote-ai-jobs-2026
+remote_ads_who_can_apply,named_region,23,259,8.9,2026-10-28 to 2026-12-26,remote-ui-ux-jobs-2026; remote-sales-jobs-2026; remote-ai-jobs-2026
+remote_ads_who_can_apply,no_limit_stated,31,259,12.0,2026-10-28 to 2026-12-26,remote-ui-ux-jobs-2026; remote-sales-jobs-2026; remote-ai-jobs-2026
+remote_ads_who_can_apply,sales: anywhere,0,92,0.0,2026-10-28 to 2026-12-26,remote-sales-jobs-2026
+remote_ads_who_can_apply,UI/UX design: anywhere,5,118,4.2,2026-10-28 to 2026-12-26,remote-ui-ux-jobs-2026
+remote_ads_who_can_apply,building AI: anywhere,3,49,6.1,2026-10-28 to 2026-12-26,remote-ai-jobs-2026
+remote_ads_who_can_apply,training AI models: anywhere (not in the 259),20,29,69.0,2026-10-28 to 2026-12-26,remote-ai-jobs-2026
+remote_ads_ai_part_of_work,UI/UX design,82,118,69.5,2026-10-28 to 2026-12-26,remote-ui-ux-jobs-2026
+application_forms_requiring,"Six or more questions beyond name, email, phone and CV",1768,2999,59.0,2026-12-27,job-application-form-questions-2026
+application_forms_requiring,Cover letter,74,2999,2.5,2026-12-27,job-application-form-questions-2026
+application_forms_requiring,"Permission to work (right to work, visa, sponsorship)",2317,2999,77.3,2026-12-27,job-application-form-questions-2026
+application_forms_requiring,Where you live,2333,2999,77.8,2026-12-27,job-application-form-questions-2026
+application_forms_requiring,LinkedIn profile,1034,2999,34.5,2026-12-27,job-application-form-questions-2026
+application_forms_requiring,Pay (expected or current),1000,2999,33.3,2026-12-27,job-application-form-questions-2026
+application_forms_requiring,Long text box,806,2999,26.9,2026-12-27,job-application-form-questions-2026
+ai_terms,Hacker News hiring posts naming an AI term,586,8432,7.0,2019,great-sorting-2027
+ai_terms,Hacker News hiring posts naming an AI term,546,7125,7.7,2020,great-sorting-2027
+ai_terms,Hacker News hiring posts naming an AI term,721,10206,7.1,2021,great-sorting-2027
+ai_terms,Hacker News hiring posts naming an AI term,671,7585,8.8,2022,great-sorting-2027
+ai_terms,Hacker News hiring posts naming an AI term,759,4175,18.2,2023,great-sorting-2027
+ai_terms,Hacker News hiring posts naming an AI term,1159,3932,29.5,2024,great-sorting-2027
+ai_terms,Hacker News hiring posts naming an AI term,1836,4044,45.4,2025,great-sorting-2027
+ai_terms,Hacker News hiring posts naming an AI term,1527,2723,56.1,2026,great-sorting-2027
+ai_terms,"Indonesian job ads naming an AI term, two boards",2,723,0.3,2019,great-sorting-2027
+ai_terms,"Indonesian job ads naming an AI term, two boards",4,602,0.7,2020,great-sorting-2027
+ai_terms,"Indonesian job ads naming an AI term, two boards",11,1112,1.0,2021,great-sorting-2027
+ai_terms,"Indonesian job ads naming an AI term, two boards",7,1376,0.5,2022,great-sorting-2027
+ai_terms,"Indonesian job ads naming an AI term, two boards",6,1180,0.5,2023,great-sorting-2027
+ai_terms,"Indonesian job ads naming an AI term, two boards",10,1454,0.7,2024,great-sorting-2027
+ai_terms,"Indonesian job ads naming an AI term, two boards",20,1463,1.4,2025,great-sorting-2027
+ai_terms,"Indonesian job ads naming an AI term, two boards",45,1226,3.7,2026,great-sorting-2027
+junior_in_title,remote cloud/DevOps and AI/ML engineer ads,6,499,1.2,2026-12-20,remote-tech-jobs-for-juniors-2026
+job_ad_red_flags,global boards: no pay figure,5755,10834,53.1,mostly Aug-Dec 2026,job-ad-red-flags
+job_ad_red_flags,two Indonesian boards: no pay figure,21694,26634,81.5,mostly Aug-Dec 2026,job-ad-red-flags
+job_ad_red_flags,two Indonesian boards: age cap,7122,26636,26.7,mostly Aug-Dec 2026,job-ad-red-flags
+job_ad_red_flags,global boards: age cap,5,12965,,mostly Aug-Dec 2026,job-ad-red-flags
+wef_calls_after_one_year,WEF 2025 call held,7,20,,2024 to 2025,wef-future-of-jobs-scorecard-2026
+wef_calls_after_one_year,went the other way,5,20,,2024 to 2025,wef-future-of-jobs-scorecard-2026
+wef_calls_after_one_year,too close to call,8,20,,2024 to 2025,wef-future-of-jobs-scorecard-2026
+change_in_share_of_ads,UI/UX designers,,,-47.9,2024 to 2025,wef-future-of-jobs-scorecard-2026
+change_in_share_of_ads,cashiers,,,37.3,2024 to 2025,wef-future-of-jobs-scorecard-2026
+change_in_share_of_ads,DevOps engineers,,,52.4,2024 to 2025,wef-future-of-jobs-scorecard-2026
