@@ -1,0 +1,9 @@
+figure,ads,out_of,percent,low_95,high_95
+who_can_apply:anywhere,0,92,0,0,4
+who_can_apply:named_countries,86,92,93,86,97
+who_can_apply:named_region,0,92,0,0,4
+who_can_apply:no_limit_stated,6,92,7,3,14
+degree_required,11,92,12,7,20
+united_states_only,48,92,,,
+names_another_country,38,92,,,
+two_years_or_less_or_first_job,15,92,,,
